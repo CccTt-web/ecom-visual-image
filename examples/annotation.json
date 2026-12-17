@@ -1,0 +1,38 @@
+{
+  "action": "annotate",
+  "requestId": "sku-001-structure-draft-v1",
+  "size": "1000x600",
+  "annotationLayout": {
+    "background": "#ffffff",
+    "textColor": "#202020",
+    "lineColor": "#315f79",
+    "fontSize": 24,
+    "heading": {
+      "text": "产品结构标注",
+      "box": { "x": 300, "y": 20, "width": 400, "height": 60 }
+    },
+    "images": [
+      {
+        "id": "front",
+        "file": "inputs/product-front.png",
+        "box": { "x": 300, "y": 100, "width": 400, "height": 420 }
+      }
+    ],
+    "labels": [
+      {
+        "imageId": "front",
+        "text": "细口鹤嘴出水口",
+        "componentBox": { "x": 0.1, "y": 0.2, "width": 0.25, "height": 0.25 },
+        "anchor": { "x": 0.2, "y": 0.3 },
+        "box": { "x": 24, "y": 180, "width": 220, "height": 84 }
+      },
+      {
+        "imageId": "front",
+        "text": "胡桃木防烫手柄",
+        "componentBox": { "x": 0.65, "y": 0.35, "width": 0.25, "height": 0.35 },
+        "anchor": { "x": 0.78, "y": 0.5 },
+        "box": { "x": 748, "y": 260, "width": 220, "height": 84 }
+      }
+    ]
+  }
+}

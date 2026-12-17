@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+ecom-visual-runs/
+outputs/
+.ecom-visual-publications/
+.ecom-media-receipts/
+coverage/
+.env
+.env.*

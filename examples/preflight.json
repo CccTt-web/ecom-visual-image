@@ -1,0 +1,7 @@
+{
+  "action": "preflight",
+  "referenceFiles": [
+    "inputs/product-front.png",
+    "inputs/product-side.png"
+  ]
+}

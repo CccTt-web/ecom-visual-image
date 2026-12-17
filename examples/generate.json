@@ -1,0 +1,9 @@
+{
+  "action": "generate",
+  "requestId": "sku-001-hero-v1",
+  "prompt": "Minimalist studio e-commerce hero shot of the ceramic pour-over kettle on warm travertine stone, soft directional daylight, clean negative space at top for headline typography, faithful to the exact spout curve and matte glaze of the reference product.",
+  "referenceFiles": [
+    "inputs/product-front.png"
+  ],
+  "size": "1024x1536"
+}

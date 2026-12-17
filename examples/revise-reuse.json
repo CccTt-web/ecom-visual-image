@@ -1,0 +1,11 @@
+{
+  "action": "revise",
+  "requestId": "sku-001-detail-v3",
+  "baseRequestId": "sku-001-detail-v1",
+  "replacements": [
+    {
+      "panelId": "P02",
+      "sourceRequestId": "sku-001-p02-fixed"
+    }
+  ]
+}

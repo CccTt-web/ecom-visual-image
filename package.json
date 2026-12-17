@@ -1,0 +1,49 @@
+{
+  "name": "ecom-visual-image",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin & Node.js toolkit for e-commerce product detail page multi-screen AI image generation, lossless vertical stitching, surgical single-panel revision, coordinate callout annotation, and SHA-256 verifiable delivery.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./runner": "./src/runner.mjs",
+    "./compose": "./src/compose.mjs",
+    "./annotations": "./src/annotations.mjs",
+    "./media": "./src/media.mjs",
+    "./publication-service": "./src/publication-service.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "ecommerce",
+    "image-generation",
+    "product-detail-page",
+    "sharp",
+    "ai-agent",
+    "visual-design"
+  ],
+  "author": "Wysander",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CccTt-web/ecom-visual-image.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CccTt-web/ecom-visual-image/issues"
+  },
+  "homepage": "https://github.com/CccTt-web/ecom-visual-image#readme",
+  "openclaw": {
+    "extensions": [
+      "./index.mjs"
+    ]
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

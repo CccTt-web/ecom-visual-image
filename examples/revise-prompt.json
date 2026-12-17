@@ -1,0 +1,11 @@
+{
+  "action": "revise",
+  "requestId": "sku-001-detail-v2",
+  "baseRequestId": "sku-001-detail-v1",
+  "replacements": [
+    {
+      "panelId": "P02",
+      "prompt": "只修正副标题文字为 '胡桃木隔热手柄 · 稳稳拿捏'，保持原图中的壶身造型、光线构图与版面其余文字不变。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "action": "collect",
+  "requestId": "sku-001-combined-final",
+  "sources": [
+    {
+      "id": "P01",
+      "requestId": "sku-001-detail-v1",
+      "panelId": "P01"
+    },
+    {
+      "id": "P02",
+      "requestId": "sku-001-p02-fixed"
+    },
+    {
+      "id": "P03",
+      "requestId": "sku-001-detail-v1",
+      "panelId": "P03"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "action": "detail",
+  "requestId": "sku-001-detail-v1",
+  "size": "1024x1536",
+  "referenceFiles": [
+    "inputs/product-front.png"
+  ],
+  "product": {
+    "name": "Matte Ceramic Pour-Over Kettle 600ml",
+    "highlights": [
+      "Precision gooseneck spout",
+      "Heat-insulated walnut handle",
+      "Food-grade 304 stainless steel interior"
+    ]
+  },
+  "panels": [
+    {
+      "id": "P01",
+      "prompt": "Screen 1 hero banner: studio e-commerce product detail poster featuring the matte ceramic gooseneck kettle centered on warm limestone, crisp daylight shadows, Chinese headline '手冲精准控流 600ml' in clean modern sans-serif at top."
+    },
+    {
+      "id": "P02",
+      "referenceFiles": [
+        "inputs/product-side.png"
+      ],
+      "prompt": "Screen 2 ergonomic detail: close-up side view highlighting the walnut wood handle and balanced pour posture, clean editorial grid layout with subtitle '胡桃木防烫手柄 · 握持舒适'."
+    },
+    {
+      "id": "P03",
+      "productReferenceMode": "no-product",
+      "prompt": "Screen 3 minimal specification typography card on warm off-white paper texture, clean structured parameter table showing Capacity 600ml, Material 304 Stainless Steel + Ceramic Glaze, Weight 420g."
+    }
+  ]
+}

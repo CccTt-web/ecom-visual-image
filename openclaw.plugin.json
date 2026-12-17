@@ -1,0 +1,42 @@
+{
+  "id": "ecom-visual-image",
+  "name": "电商视觉生图执行器",
+  "version": "1.0.0",
+  "description": "电商商详多屏生图、商品参考图门禁校验、无损纵向拼接、指定分屏修订重拼与本地坐标标注插件。",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "providerId": {
+        "type": "string",
+        "minLength": 1,
+        "description": "宿主公开生图 provider ID；只有一个已配置 provider 时可省略。"
+      },
+      "model": {
+        "type": "string",
+        "minLength": 1,
+        "description": "可选默认模型 ID，Tool 参数可覆盖；省略时由选定 provider 选择默认模型。"
+      },
+      "outputRoot": {
+        "type": "string",
+        "minLength": 1,
+        "description": "可选图片与任务存档绝对路径，仍须符合宿主文件权限；省略使用当前 workspace。"
+      },
+      "timeoutMs": {
+        "type": "integer",
+        "minimum": 1000,
+        "maximum": 600000,
+        "default": 180000,
+        "description": "传给 provider 的超时毫秒数；未知结果不会自动重试。"
+      }
+    }
+  },
+  "contracts": {
+    "services": [
+      "ecom-visual-image-publication"
+    ],
+    "tools": [
+      "ecom_visual_image_run"
+    ]
+  }
+}
